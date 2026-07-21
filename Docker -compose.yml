@@ -1,0 +1,12 @@
+version: "3.9"
+
+services:
+  api:
+    image: kamalhadadd/freelancerwork:latest
+    container_name: freelancerwork_api
+    build: .
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env
+    restart: always
